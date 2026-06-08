@@ -1,0 +1,101 @@
+/* intranet.css */
+body {
+    background-color: #1a1a1a;
+    color: #333;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+.layout-intranet {
+    display: flex;
+    height: 100vh;
+}
+
+/* O Menu Lateral Escuro */
+.menu-lateral {
+    background-color: #0B0B10;
+    color: #9c4be0;
+    width: 250px;
+    padding: 20px;
+    border-right: 2px solid #572671;
+}
+
+.menu-lateral hr {
+    border-color: #572671;
+    margin-bottom: 20px;
+}
+
+.menu-lateral ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.menu-lateral li {
+    margin-bottom: 15px;
+}
+
+.menu-lateral a {
+    color: #a67cbf;
+    text-decoration: none;
+    font-size: 0.9em;
+    display: block;
+    transition: 0.2s;
+}
+
+.menu-lateral a:hover, .menu-lateral a.ativo {
+    color: #fff;
+    text-shadow: 0 0 5px #9c4be0;
+}
+
+.menu-lateral .logout a {
+    color: #ff3333;
+    margin-top: 50px;
+}
+
+/* O Relatório no Centro (Parecendo Papel) */
+.conteudo-relatorio {
+    flex-grow: 1;
+    background-color: #e6e6e6; /* Cinza papel velho */
+    padding: 40px 80px;
+    overflow-y: auto;
+}
+
+.cabecalho-doc {
+    text-align: center;
+    border-bottom: 3px double #000;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.cabecalho-doc h1 {
+    margin: 0;
+    font-size: 2em;
+    letter-spacing: 2px;
+}
+
+.cabecalho-doc p {
+    color: #800000;
+    font-weight: bold;
+    font-size: 0.8em;
+}
+
+/* Ferramentas de Narrativa */
+.caixa-alerta {
+    background-color: #ffcccc;
+    border-left: 5px solid #cc0000;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+/* O clássico texto censurado da SCP */
+.tarja-preta {
+    background-color: #000;
+    color: #000;
+    padding: 0 5px;
+    user-select: none;
+}
+
+.tarja-preta:hover {
+    color: #333; /* Deixa uma pista sutil se o jogador passar o mouse em cima com muita atenção */
+}
